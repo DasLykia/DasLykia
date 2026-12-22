@@ -6,8 +6,8 @@
 </p>
 
 <div align="center">
-  <a href="https://nice-readme.vercel.app/github-stats" target="_blank" rel="noopener noreferrer"><img src="https://helio-github-stats.vercel.app/api?username=daslykia&custom_title=GitHub+Stats&theme=dark&title_color=2f80ed&text_color=434d58&icon_color=4c71f2&ring_color=2f80ed&border_color=e4e2e2&hide_border=false&locale=en&border_radius=4.5&card_width=466&hide_title=false&hide_rank=false&rank_icon=github&show_icons=true&include_all_commits=true&line_height=25&text_bold=true&disable_animations=false&number_format=short" alt="GitHub Stats" width="466" height="auto" loading="lazy" /></a>
-  <a href="https://nice-readme.vercel.app/streak-stats" target="_blank" rel="noopener noreferrer"><img src="https://github-streak-stats-ruby.vercel.app/?user=daslykia&theme=dark&hide_border=false&border_radius=4.5&locale=en&short_numbers=false&mode=daily&disable_animations=false&card_width=466&card_height=194&hide_total_contributions=false&hide_current_streak=false&hide_longest_streak=false" alt="GitHub Streak de daslykia" width="466" height="194" loading="lazy" /></a>
+  <a href="https://nice-readme.vercel.app/github-stats" target="_blank" rel="noopener noreferrer"><img src="https://helio-github-stats.vercel.app/api?username=daslykia&custom_title=GitHub+Stats&theme=dark&title_color=2f80ed&text_color=434d58&icon_color=4c71f2&ring_color=2f80ed&border_color=e4e2e2&hide_border=false&locale=en&border_radius=4.5&card_width=466&hide_title=false&hide_rank=false&rank_icon=github&show_icons=true&include_all_commits=true&line_height=25&text_bold=true&disable_animations=false&number_format=short" alt="GitHub Stats" width="410" loading="lazy" /></a>
+  <a href="https://nice-readme.vercel.app/streak-stats" target="_blank" rel="noopener noreferrer"><img src="https://streak-stats.demolab.com/?user=daslykia&theme=dark&hide_border=false&border_radius=4.5&locale=en&short_numbers=false&mode=daily&disable_animations=false&card_width=466&card_height=194&hide_total_contributions=false&hide_current_streak=false&hide_longest_streak=false" alt="GitHub Streak" width="410" loading="lazy" /></a>
 </div>
 
 <br>
@@ -107,10 +107,10 @@
 
 ## `// Projects`
 
-### 🎙️ Resona
-A desktop application designed to help vocalists build a consistent training habit. It tracks daily streaks, logs session duration, handles audio recording, and includes **seamless auto-updates powered by Velopack**.
+### 🎙️ [Resona](https://github.com/DasLykia/Resona)
+A Windows app for daily voice training. It guides you through your routine, shows your **pitch and resonance live**, and lets you hear how your voice changes over the months. Everything stays on your computer, with no account needed.
 <br>
 <img src="https://img.shields.io/badge/Electron-47848F?style=flat-square&logo=electron&logoColor=white" />
 <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
 <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" />
-<img src="https://img.shields.io/badge/Velopack-Auto_Updates-blueviolet?style=flat-square" />
+<a href="https://github.com/DasLykia/Resona/releases/latest"><img src="https://img.shields.io/github/v/release/DasLykia/Resona?style=flat-square&label=Download&color=blueviolet" alt="Download the latest release" /></a>
